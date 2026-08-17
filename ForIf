@@ -1,0 +1,12 @@
+vendas = [1200,1500,300,800,900,100,450,3000,700,5000]
+meta = 1200
+metas_batidas = 0
+quant_funcionarios = 10 
+t_vendas = len(vendas)
+for venda in vendas:
+    if venda >= meta:
+        metas_batidas += 1
+        print(venda)
+print (f"a quantidade de metas batidas é {metas_batidas}")
+print ('o porcentual de funcionarios que bateram a meta foi {:.0%}'.format(metas_batidas/quant_funcionarios))
+
