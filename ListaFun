@@ -1,0 +1,8 @@
+funcionarios = [
+    "Ana Silva",    "João Santos",    "Bia Oliveira",   "Caio Souza",     "Leo Lima",
+    "Lia Costa",    "Rui Pereira",    "Eva Alves",      "Ivo Rocha",      "Mel Martins",
+    "Tito Ribeiro", "Nina Cardoso",   "Otto Ramos",     "Lara Dias",      "Max Melo",
+    "Jade Castro",  "Tom Pinto",      "Liz Araujo",     "Ben Duarte",     "Mia Gomes",
+    "Davi Barbosa", "Thais Freire",   "Yuri Correia",   "Gabi Nogueira",  "Hugo Farias",
+    "Luna Cavalcanti","Theo Rezende",  "Nina Sampaio",   "Yuri Mendes",    "Clara Azevedo"
+]
